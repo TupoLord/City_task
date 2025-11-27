@@ -8,10 +8,20 @@ uvicorn app.main:app --reload
 ```
 ## Переходим на страницу со Swagger UI по ссылке http://127.0.0.1:8000/docs
 
-Энпоинты:
 
-1. GET /cities - Получить список городов
-2. POST /cities - Добавить город
-3. GET /cities/{city_id} - Получить конкретный город по его id
-4. DELETE /cities/{city_id} - Удалить конкретный город по его id
-5. GET /nearest - Получить ближайший город по нашим координатам которые мы вводим
+Документация: /docs (Swagger) .
+
+Auth
+POST /auth/register — регистрация.
+POST /auth/login — логин, выдаёт access_token.
+POST /auth/logout — «выход».
+GET /auth/me — текущий пользователь.
+PUT /auth/me — обновить профиль.
+DELETE /auth/me — удаление.
+
+Города
+GET /cities - Получить список городов
+POST /cities - Добавить город
+GET /cities/{city_id} - Получить конкретный город по его id
+DELETE /cities/{city_id} - Удалить конкретный город по его id
+GET /nearest - Получить ближайший город по нашим координатам которые мы вводим
